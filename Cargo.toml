@@ -1,0 +1,12 @@
+[package]
+name = "transfer-entropy-est"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Transfer entropy estimation with surrogate significance and sparsity refusal"
+repository = "https://github.com/SuperInstance/transfer-entropy-est"
+keywords = ["transfer-entropy", "information-theory", "causality", "surrogate", "estimator"]
+categories = ["science", "algorithms"]
+
+[dependencies]
